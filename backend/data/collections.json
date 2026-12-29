@@ -1,0 +1,19 @@
+[
+  {"id":"bukhari","name_en":"Sahih al-Bukhari","name_ar":"صحيح البخاري","author_en":"Imam al-Bukhari","author_ar":"الإمام البخاري","kind":"hadith","source":"fawaz"},
+  {"id":"muslim","name_en":"Sahih Muslim","name_ar":"صحيح مسلم","author_en":"Imam Muslim","author_ar":"الإمام مسلم","kind":"hadith","source":"fawaz"},
+  {"id":"abudawud","name_en":"Sunan Abi Dawud","name_ar":"سنن أبي داود","author_en":"Imam Abu Dawud","author_ar":"الإمام أبو داود","kind":"hadith","source":"fawaz"},
+  {"id":"tirmidhi","name_en":"Jami at-Tirmidhi","name_ar":"جامع الترمذي","author_en":"Imam at-Tirmidhi","author_ar":"الإمام الترمذي","kind":"hadith","source":"fawaz"},
+  {"id":"nasai","name_en":"Sunan an-Nasa'i","name_ar":"سنن النسائي","author_en":"Imam an-Nasa'i","author_ar":"الإمام النسائي","kind":"hadith","source":"fawaz"},
+  {"id":"ibnmajah","name_en":"Sunan Ibn Majah","name_ar":"سنن ابن ماجه","author_en":"Imam Ibn Majah","author_ar":"الإمام ابن ماجه","kind":"hadith","source":"fawaz"},
+  {"id":"malik","name_en":"Muwatta Malik","name_ar":"موطأ مالك","author_en":"Imam Malik","author_ar":"الإمام مالك","kind":"hadith","source":"fawaz"},
+  {"id":"nawawi","name_en":"Forty Hadith of an-Nawawi","name_ar":"الأربعون النووية","author_en":"Imam an-Nawawi","author_ar":"الإمام النووي","kind":"hadith","source":"fawaz"},
+  {"id":"qudsi","name_en":"Forty Hadith Qudsi","name_ar":"الأربعون القدسية","author_en":"Various","author_ar":"متعدد","kind":"hadith","source":"fawaz"},
+  {"id":"dehlawi","name_en":"Forty Hadith of Shah Waliullah","name_ar":"أربعون الشاه ولي الله","author_en":"Shah Waliullah Dehlawi","author_ar":"الشاه ولي الله الدهلوي","kind":"hadith","source":"fawaz"},
+  {"id":"riyad","name_en":"Riyad as-Salihin","name_ar":"رياض الصالحين","author_en":"Imam an-Nawawi","author_ar":"الإمام النووي","kind":"hadith","source":"sunnah","folder":"other_books","file":"riyad_assalihin"},
+  {"id":"shamail","name_en":"Shamail Muhammadiyah","name_ar":"الشمائل المحمدية","author_en":"Imam at-Tirmidhi","author_ar":"الإمام الترمذي","kind":"hadith","source":"sunnah","folder":"other_books","file":"shamail_muhammadiyah"},
+  {"id":"bulugh","name_en":"Bulugh al-Maram","name_ar":"بلوغ المرام","author_en":"Ibn Hajar al-Asqalani","author_ar":"ابن حجر العسقلاني","kind":"hadith","source":"sunnah","folder":"other_books","file":"bulugh_almaram"},
+  {"id":"adab","name_en":"Al-Adab Al-Mufrad","name_ar":"الأدب المفرد","author_en":"Imam al-Bukhari","author_ar":"الإمام البخاري","kind":"hadith","source":"sunnah","folder":"other_books","file":"aladab_almufrad"},
+  {"id":"mishkat","name_en":"Mishkat al-Masabih","name_ar":"مشكاة المصابيح","author_en":"Al-Khatib at-Tabrizi","author_ar":"الخطيب التبريزي","kind":"hadith","source":"sunnah","folder":"other_books","file":"mishkat_almasabih"},
+  {"id":"darimi","name_en":"Sunan ad-Darimi","name_ar":"سنن الدارمي","author_en":"Imam ad-Darimi","author_ar":"الإمام الدارمي","kind":"hadith","source":"sunnah","folder":"the_9_books","file":"darimi"},
+  {"id":"ahmad","name_en":"Musnad Ahmad","name_ar":"مسند أحمد","author_en":"Imam Ahmad ibn Hanbal","author_ar":"الإمام أحمد بن حنبل","kind":"hadith","source":"sunnah","folder":"the_9_books","file":"ahmed"}
+]
